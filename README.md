@@ -1,42 +1,41 @@
-# FUSAL Case Study Analysis
+# FUSAL case study: child malnutrition and anaemia in El Salvador
 
-This repository contains data analysis, visualizations, and insights for the FUSAL project, which is part of the **Social Innovation diploma** at the **University for Peace (UPEACE)**. The project was conducted as a requirement for the **Monitoring & Evaluation Fundamentals: Measuring Outcomes & Impact** course, focusing on evaluating malnutrition patterns across different communities and measuring outcomes to assess the impact of interventions.
+Analysis of monitoring data from six communities, 2014 to 2017, for the Monitoring & Evaluation Fundamentals course at the University for Peace (UPEACE).
 
-## Table of Contents
-- [Project Overview](#project-overview)
-- [Data](#data)
-- [Results and Insights](#results-and-insights)
-  - [Sample Visualization](#sample-visualization)
-  - [Recommendations](#recommendations)
-- [License](#license)
+**Question:** where are chronic malnutrition and anaemia improving, where are they not, and what should the programme check next?
 
-## Project Overview
+## Main findings
 
-The **FUSAL Case Study** is a core part of the **Social Innovation diploma** at **UPEACE** under the **Monitoring & Evaluation Fundamentals: Measuring Outcomes & Impact** course. It focuses on evaluating malnutrition rates across different regions in El Salvador, analyzing key trends and developing evidence-based insights. The project aims to:
+- Chronic malnutrition in **Apaneca** rose from 7% (2015) to 19.7% (2017).
+- **Guaymango** was the only community above the national average on both indicators in 2017.
+- **Cluster Morazán** had the steadiest fall in chronic malnutrition: 21% to 12.8%.
+- Anaemia fell by more than 10 points in five of six communities in 2015. The size of the drop suggests a measurement check.
 
-- Detect patterns of malnutrition across specific communities.
-- Identify unexpected trends and anomalies.
-- Propose actionable recommendations based on data-driven insights.
+There is no comparison group, so these are trends, not programme effects. Full findings, limits and recommendations are in [Report.md](Report.md).
 
-The analysis was performed using Python and various libraries to process, visualize, and analyze the data.
+![Chronic malnutrition by community](figures/chronic_malnutrition.png)
 
-## Data
+## Correction, December 2026
 
-The dataset contains records of malnutrition rates from several communities, including Guaymango, Chiltiupan, and Apaneca, covering the period from 2014 to 2017. The data is used to examine longitudinal trends and identify any significant changes over time.
+The source file contains two tables. The first version of this project merged them and reported anaemia values as malnutrition. The notebook now separates them on loading and checks the result. The report and charts were redone.
 
-## Results and Insights
+## Files
 
-Key findings from the analysis include:
-- **Guaymango** shows persistently high malnutrition rates with little improvement.
-- **Chiltiupan** presents significant fluctuations, with only temporary improvements between 2014 and 2017.
-- **Apaneca** and **Ataco** show continuous declines in malnutrition rates, likely due to successful interventions.
-  
-Further insights and recommendations for future action are detailed in the `Report.md`.
+| File | Content |
+|---|---|
+| `main.ipynb` | Loading, data checks, changes over time, charts |
+| `Report.md` | Findings, limits and recommendations |
+| `Chronic_malnutrition_Anemia.csv` | Source data, unchanged |
+| `fusal_tidy.csv` | Clean data: one row per indicator, community and period |
+| `figures/` | Charts |
 
-### Sample Visualization
-![Bar graph showing malnutrition rates](https://github.com/ib-frida/FUSAL-Case-Study-Analysis/blob/a61d23b5ad8b7b99b01039157a2df127bae31f3a/graph-bar.png)
+## Run it
 
+```
+pip install pandas matplotlib jupyter
+jupyter notebook main.ipynb
+```
 
-## License
+## Licence
 
-This project is licensed under the MIT License. Please refer to the `LICENSE` file for further details.
+Code: MIT, see [LICENSE](LICENSE). The data comes from the UPEACE course case study and is not covered by that licence.

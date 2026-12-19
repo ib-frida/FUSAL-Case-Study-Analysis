@@ -1,82 +1,82 @@
-# FUSAL Malnutrition Case Study: Data Analysis Report
+# Child malnutrition and anaemia in six communities of El Salvador, 2014 to 2017
 
-### Overview
+Prepared by Frida Ibarra for the Monitoring & Evaluation Fundamentals course, University for Peace (UPEACE). Corrected December 2026.
 
-This report is an analysis of malnutrition data for various communities in El Salvador from 2014 to 2017, conducted as part of the **Social Innovation diploma** at **UPEACE**, for the course **Monitoring & Evaluation Fundamentals: Measuring Outcomes & Impact**. The goal of this analysis is to detect malnutrition patterns, evaluate the effectiveness of interventions, and provide actionable recommendations for improving community health outcomes.
+> **Correction.** The first version of this report merged two indicators and described anaemia values as chronic malnutrition. Its findings for Guaymango, Apaneca and Chiltiupán were wrong. This version replaces it.
 
-### Key Communities Analyzed
+## Summary
 
--   **Guaymango**
--   **Chiltiupan**
--   **Apaneca**
--   **Ataco**
--   **San Julián**
--   **Cluster Morazán**
+- **Every community was below its baseline in 2017** on both indicators. The data cannot show whether the programme caused this.
+- **Apaneca needs attention.** Chronic malnutrition rose from 7% in 2015 to 19.7% in 2017, close to the national rural average of 21.2%.
+- **Guaymango is the only community above the national average on both indicators** in 2017: 23.4% for chronic malnutrition and 28.2% for anaemia.
+- **Cluster Morazán improved most steadily.** Chronic malnutrition fell every year, from 21% in 2014 to 12.8% in 2017.
+- **The 2015 anaemia figures need checking.** Five of six communities fell by more than 10 points in one year, and three of them rose in both following years.
 
-## Patterns Observed in the Data
+## Indicators
 
-![Bar graph showing malnutrition rates in various communities](https://github.com/ib-frida/FUSAL-Case-Study-Analysis/blob/a61d23b5ad8b7b99b01039157a2df127bae31f3a/graph-bar.png)
+| Indicator | What the source gives | Not stated in the source |
+|---|---|---|
+| Chronic malnutrition | Percentage per community; national rural average 21.2% | Age group, definition, sample size, year of the national figure |
+| Anaemia, children under 5 | Percentage per community; national average 23% | Haemoglobin cut-off, sample size, year of the national figure |
 
-#### **Guaymango**
+Chronic malnutrition usually means low height for age (stunting), which changes slowly. Anaemia can change within months. They should be read separately.
 
-Guaymango shows consistently **higher levels of chronic malnutrition** across all years, with a significant spike in 2014, where the rate surpassed 40%. After a sharp decline in 2015 to about 14%, malnutrition rates began to rise again, suggesting that while interventions in 2015 were initially effective, they were not sustainable over time.
+The year next to each community name is read as its baseline year.
 
-#### **Chiltiupan**
+## Findings
 
-Chiltiupan exhibits a fluctuating pattern. Malnutrition rates dropped significantly in **2015**, indicating effective interventions or positive external factors during that year. However, this was followed by a rise in malnutrition in **2016** and **2017**, showing that the gains were short-lived, and the situation worsened again over time.
+### Chronic malnutrition (%)
 
-#### **Apaneca and Ataco**
+| Community | Baseline (year) | 2014 | 2015 | 2016 | 2017 | Change 2014 to 2017, points |
+|---|---|---|---|---|---|---|
+| Apaneca | 47 (2004) | 14 | 7 | 16.4 | 19.7 | +5.7 |
+| Ataco | 49 (2007) | 15 | 14 | 13.7 | 12.4 | -2.6 |
+| San Julián | 37 (2005) | 12.5 | 10 | 13.7 | 13 | +0.5 |
+| Guaymango | 41 (2008) | 23 | 27 | 21.5 | 23.4 | +0.4 |
+| Cluster Morazán | 24 (2012) | 21 | 18.5 | 16 | 12.8 | -8.2 |
+| Chiltiupán | 22 (2014) | 20 | 18 | 16.3 | 16.3 | -3.7 |
 
-Both Apaneca and Ataco present a **positive trend** of declining malnutrition rates, especially after 2015. This suggests that the interventions in these communities have been more effective and sustained compared to others, leading to continuous improvements in nutritional outcomes.
+![Chronic malnutrition by community](figures/chronic_malnutrition.png)
 
-#### **San Julián**
+- **Apaneca** lost ground after 2015. Because stunting usually moves slowly, a 9.4-point rise in one year should be checked before it is explained.
+- **Guaymango** shows no progress since 2014.
+- **Ataco, Cluster Morazán and Chiltiupán** fell or held every year.
+- **San Julián** stayed between 10% and 13.7%.
 
-San Julián shows **stable but low malnutrition rates** throughout the years, with only a slight decrease in 2015. The rates are among the lowest in the dataset, indicating that this community may have consistently effective nutrition and health interventions in place.
+### Anaemia, children under 5 (%)
 
-#### **Cluster Morazán**
+| Community | Baseline (year) | 2014 | 2015 | 2016 | 2017 | Change 2014 to 2017, points |
+|---|---|---|---|---|---|---|
+| Apaneca | 43 (2004) | 21 | 9 | 11 | 6.6 | -14.4 |
+| Ataco | 49 (2007) | 22 | 4 | 10 | 12.2 | -9.8 |
+| San Julián | 89 (2005) | 23 | 5 | 7 | 11.8 | -11.2 |
+| Guaymango | 40 (2008) | 45 | 14 | 26 | 28.2 | -16.8 |
+| Cluster Morazán | 34 (2012) | 23 | 12.6 | 10 | 11.5 | -11.5 |
+| Chiltiupán | 45 (2014) | 28 | 30 | 19.4 | 15.6 | -12.4 |
 
-Cluster Morazán demonstrates **gradual improvement** in malnutrition, with the most noticeable decline occurring in 2017. This suggests a slow but steady progression toward reducing malnutrition, possibly due to ongoing intervention programs that have had a cumulative effect over time.
+![Anaemia by community](figures/anaemia.png)
 
-### Patterns Summary
+- **All six** were lower in 2017 than in 2014.
+- **Guaymango** fell 31 points in 2015, then regained 14.2 points by 2017.
+- **Ataco and San Julián** also rose in both 2016 and 2017, from very low 2015 values.
+- **Chiltiupán** is the only community that did not fall in 2015. Its improvement came later.
+- **Apaneca** has the lowest anaemia in 2017 while its chronic malnutrition is rising. Merging the indicators hid this.
 
-![Heat map showing malnutrition data](https://github.com/ib-frida/FUSAL-Case-Study-Analysis/blob/ec495bfbe0e354977c79d66385772319c1af3ef8/heatmap.png)
+## Limits
 
--   **High malnutrition** and fluctuating rates in **Guaymango** and **Chiltiupan** indicate challenges with sustaining improvements.
--   **Apaneca, Ataco, and San Julián** show positive or stable trends, suggesting effective interventions.
--   **Cluster Morazán** is steadily improving, likely benefiting from consistent efforts to address malnutrition.
+- **No comparison group.** Changes cannot be credited to the programme.
+- **No sample sizes.** Small changes may be noise. As an illustration, a 20% rate measured on 100 children has a 95% interval of about 13% to 29%.
+- **Different baseline years**, from 2004 to 2014. Baseline changes should not be ranked across communities.
+- **No data between the early baselines and 2014.**
+- **National averages are undated**, and the one for anaemia is not specific to rural areas.
 
-## Unexpected Findings
+## Recommendations
 
-A few unexpected patterns emerged from the data:
-
-### **Sharp Decline and Rebound in Guaymango**
-
-Guaymango’s malnutrition rate experienced a **sharp decline** in 2015, falling from above 40% to around 14%. This was followed by a **gradual rebound** in the following years. This raises questions about what caused such a dramatic drop and why it was not sustained. Understanding the specific factors that led to the temporary success in 2015 could help shape future interventions.
-
-### **Fluctuations in Chiltiupan**
-
-Chiltiupan shows a **rise and fall pattern**, with a decline in malnutrition in 2015, followed by a rise again in subsequent years. This suggests that while some short-term success was achieved, the interventions were not able to maintain their effectiveness long-term.
-
-## Conclusions Based on the Data
-
-![Linear graph showing malnutrition trends](https://github.com/ib-frida/FUSAL-Case-Study-Analysis/blob/ec495bfbe0e354977c79d66385772319c1af3ef8/linear-graph.png)
-
-### **Guaymango**
-
-The consistently high malnutrition rates in Guaymango suggest persistent challenges, even though 2015 saw a temporary improvement. There are likely deeper **structural issues** at play, such as food security, economic instability, or insufficient long-term support. A more detailed investigation into what worked in 2015 and why it failed afterward could help develop more sustainable interventions.
-
-### **Chiltiupan**
-
-Chiltiupan’s malnutrition rates demonstrate the importance of **sustaining interventions** over time. Short-term successes must be followed by ongoing support and adaptability to changing circumstances, which may have been lacking in this community.
-
-### **Apaneca and Ataco**
-
-The steady decline in malnutrition in Apaneca and Ataco indicates that these communities are **benefiting from effective interventions**. These programs should be further supported and could serve as models for replication in other areas.
-
-### **San Julián**
-
-San Julián’s stable malnutrition rates indicate that **effective systems** are in place for maintaining community health. Monitoring and reinforcing these strategies will ensure that the community continues to maintain low malnutrition levels.
-
-### **Cluster Morazán**
-
-The gradual improvement in Cluster Morazán highlights the **long-term benefits** of sustained interventions. Focusing on refining and scaling successful programs could accelerate the decline in malnutrition rates.
+| Priority | Action | Why |
+|---|---|---|
+| 1 | Check how anaemia was measured in 2015: sample, season, device, cut-off | Large drops in five communities at once |
+| 2 | Review Apaneca: who was measured in 2015 to 2017, and what changed in services, food prices or population | Chronic malnutrition up 12.7 points in two years |
+| 3 | Run a joint nutrition and anaemia review in Guaymango | Above the national average on both |
+| 4 | Report the number of children measured with every rate | Allows confidence intervals |
+| 5 | Add a comparison, such as similar communities that have not yet joined | Needed to estimate programme effect |
+| 6 | Interview staff in Cluster Morazán about what they did each year | Steadiest improvement; possible lessons, not yet proof |
