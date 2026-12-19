@@ -6,11 +6,11 @@ Prepared by Frida Ibarra for the Monitoring & Evaluation Fundamentals course, Un
 
 ## Summary
 
-- **Every community was below its baseline in 2017** on both indicators. The data cannot show whether the programme caused this.
-- **Apaneca needs attention.** Chronic malnutrition rose from 7% in 2015 to 19.7% in 2017, close to the national rural average of 21.2%.
-- **Guaymango is the only community above the national average on both indicators** in 2017: 23.4% for chronic malnutrition and 28.2% for anaemia.
-- **Cluster Morazán improved most steadily.** Chronic malnutrition fell every year, from 21% in 2014 to 12.8% in 2017.
-- **The 2015 anaemia figures need checking.** Five of six communities fell by more than 10 points in one year, and three of them rose in both following years.
+- Every community was below its baseline in 2017 on both indicators. The data cannot show whether the programme caused this.
+- In Apaneca, chronic malnutrition rose from 7% in 2015 to 19.7% in 2017, close to the national rural average of 21.2%.
+- Guaymango is the only community above the national average on both indicators in 2017: 23.4% for chronic malnutrition and 28.2% for anaemia.
+- Cluster Morazán had the steadiest improvement. Chronic malnutrition fell every year, from 21% in 2014 to 12.8% in 2017.
+- The 2015 anaemia figures should be checked. Five of six communities fell by more than 10 points in one year, and three of them rose in both following years.
 
 ## Indicators
 
@@ -38,10 +38,10 @@ The year next to each community name is read as its baseline year.
 
 ![Chronic malnutrition by community](figures/chronic_malnutrition.png)
 
-- **Apaneca** lost ground after 2015. Because stunting usually moves slowly, a 9.4-point rise in one year should be checked before it is explained.
-- **Guaymango** shows no progress since 2014.
-- **Ataco, Cluster Morazán and Chiltiupán** fell or held every year.
-- **San Julián** stayed between 10% and 13.7%.
+- Apaneca lost ground after 2015. Because stunting usually moves slowly, a 9.4-point rise in one year should be checked before it is explained.
+- Guaymango shows no progress since 2014.
+- Ataco, Cluster Morazán and Chiltiupán fell or held every year.
+- San Julián stayed between 10% and 13.7%.
 
 ### Anaemia, children under 5 (%)
 
@@ -56,19 +56,19 @@ The year next to each community name is read as its baseline year.
 
 ![Anaemia by community](figures/anaemia.png)
 
-- **All six** were lower in 2017 than in 2014.
-- **Guaymango** fell 31 points in 2015, then regained 14.2 points by 2017.
-- **Ataco and San Julián** also rose in both 2016 and 2017, from very low 2015 values.
-- **Chiltiupán** is the only community that did not fall in 2015. Its improvement came later.
-- **Apaneca** has the lowest anaemia in 2017 while its chronic malnutrition is rising. Merging the indicators hid this.
+- All six were lower in 2017 than in 2014.
+- Guaymango fell 31 points in 2015, then regained 14.2 points by 2017.
+- Ataco and San Julián also rose in both 2016 and 2017, from very low 2015 values.
+- Chiltiupán is the only community that did not fall in 2015. Its improvement came later.
+- Apaneca has the lowest anaemia in 2017 while its chronic malnutrition is rising. Merging the indicators hid this.
 
 ## Limits
 
-- **No comparison group.** Changes cannot be credited to the programme.
-- **No sample sizes.** Small changes may be noise. As an illustration, a 20% rate measured on 100 children has a 95% interval of about 13% to 29%.
-- **Different baseline years**, from 2004 to 2014. Baseline changes should not be ranked across communities.
-- **No data between the early baselines and 2014.**
-- **National averages are undated**, and the one for anaemia is not specific to rural areas.
+- There is no comparison group, so changes cannot be credited to the programme.
+- The source gives no sample sizes, so small changes may be noise. As an illustration, a 20% rate measured on 100 children has a 95% interval of about 13% to 29%.
+- Baselines come from different years, 2004 to 2014, so baseline changes should not be ranked across communities.
+- There are no data between the early baselines and 2014.
+- National averages are undated, and the one for anaemia is not specific to rural areas.
 
 ## Recommendations
 
