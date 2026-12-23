@@ -30,7 +30,7 @@ The source file contains two tables. The first version of this project merged th
 ## Run it
 
 ```
-pip install pandas matplotlib jupyter
+pip install -r requirements.txt
 jupyter notebook main.ipynb
 ```
 
